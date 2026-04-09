@@ -1,0 +1,7 @@
+DEFAULT_PROVIDER = "openrouter"
+
+OPENAI_MODEL = ""
+OPENROUTER_MODEL = ""
+GEMINI_MODEL = ""
+
+
