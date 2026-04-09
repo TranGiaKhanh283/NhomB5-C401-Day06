@@ -151,7 +151,7 @@ flowchart TD
     A[User nhập câu hỏi] --> B[Preprocess input<br/>chuẩn hóa text + kiểm tra từ khóa an toàn]
     B --> C[Rule-based intent routing]
 
-    C -->|Tư vấn mua xe| D[Agent tư vấn xe<br/>dùng prompt + mock data xe]
+    C -->|Tư vấn mua xe| D[Agent tư vấn xe<Lbr/>dùng prompt + mock data xe]
     C -->|Đặt lịch bảo dưỡng| E[Agent đặt lịch<br/>dùng prompt + mock data lịch]
     C -->|Phân tích review| F[Agent phân tích review<br/>tag sentiment/topic từ dữ liệu mẫu]
     C -->|Không rõ intent| G[Fallback hỏi lại<br/>thu thêm thông tin]
