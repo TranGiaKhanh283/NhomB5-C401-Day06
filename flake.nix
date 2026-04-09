@@ -16,7 +16,7 @@
           packages = with pkgs; [
             py
             uv
-
+            python312Packages.ipython
             pkg-config
             gcc
             openssl
@@ -29,7 +29,7 @@
 
           shellHook = ''
             export VENV_DIR="venv"
-            export LD_LIBRARY_PATH="${pkgs.lib.makeLibraryPath [ pkgs.openssl pkgs.zlib pkgs.libffi ]}:$LD_LIBRARY_PATH"
+            export LD_LIBRARY_PATH="${pkgs.lib.makeLibraryPath [ pkgs.openssl pkgs.zlib pkgs.libffi pkgs.stdenv.cc.cc.lib ]}:$LD_LIBRARY_PATH"
 
             if [ ! -d "$VENV_DIR" ]; then
               uv venv --python ${py}/bin/python "$VENV_DIR"

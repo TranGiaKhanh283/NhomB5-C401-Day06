@@ -8,15 +8,15 @@
 
 ```text
 SÁNG (9:00-13:00)              CHIỀU (14:00-16:00)            DEMO DAY (16:00-18:00)
-┌────────────────────┐        ┌────────────────────┐         ┌────────────────────┐
-│   BUILD PROTOTYPE   │        │   POLISH + PREP     │         │  DEMO ROUND          │
+┌──────────────────-──┐        ┌─────────────────-───┐         ┌────────────────-────┐
+│   BUILD PROTOTYPE   │        │   POLISH + PREP     │         │  DEMO ROUND         │
 │                     │        │                     │         │  (lần lượt/zone)    │
-│  M1: Canvas check   │        │  Polish prototype    │         │  10 phút/nhóm        │
-│  Build              │   →    │  Viết demo script    │    →    ├────────────────────┤
-│  M2: Show 1 thứ     │        │  M4: Dry run + setup │         │  TOP TEAMS PRESENT  │
-│  Build tiếp         │        │                     │         │  + TRAO GIẢI         │
+│  M1: Canvas check   │        │  Polish prototype   │         │  10 phút/nhóm       │
+│  Build              │   →    │  Viết demo script   │    →    ├─────────────────-───┤
+│  M2: Show 1 thứ     │        │  M4: Dry run + setup│         │  TOP TEAMS PRESENT  │
+│  Build tiếp         │        │                     │         │  + TRAO GIẢI        │
 │  M3: SPEC final     │        │                     │         │                     │
-└────────────────────┘        └────────────────────┘         └────────────────────┘
+└────────────────-────┘        └─────────────-───────┘         └──────────────────-──┘
 ```
 
 ---

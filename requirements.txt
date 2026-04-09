@@ -2,3 +2,6 @@ openai
 langchain
 langgraph
 python-dotenv
+google
+google-genai
+flask
