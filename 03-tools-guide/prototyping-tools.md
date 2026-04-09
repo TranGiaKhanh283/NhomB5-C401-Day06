@@ -134,7 +134,7 @@ Jupyter notebook online, free GPU. Chạy Python + gọi API trực tiếp.
 | Biết Python cơ bản | Streamlit / Colab + API | Working prototype |
 | Dev experience | Claude Code / Antigravity / Cursor | Working prototype |
 
-Bất kể chọn gì: phải demo được trong 2 phút + mỗi người giải thích được phần mình.
+Bất kể chọn gì: phải demo được trong 5 phút + mỗi người giải thích được phần mình.
 
 ---
 

@@ -1,24 +1,29 @@
-# Demo script — 2 phút
+# Demo script — 5 phút trình bày + 5 phút Q&A
 
-Cấu trúc demo cho demo round. Tổng 2 phút, mỗi người trong nhóm nói ít nhất 1 phần.
+Cấu trúc demo cho demo round. Tổng 10 phút/nhóm: 5 phút trình bày + 5 phút Q&A từ peer và GV. Mỗi người trong nhóm nói ít nhất 1 phần.
 
 ---
 
-## Structure
+## Structure (5 phút trình bày)
 
 | Phần | Thời gian | Nội dung | Ai nói |
 |------|-----------|----------|--------|
-| **Problem** | 20 giây | Ai gặp vấn đề gì? Hiện giải thế nào? Tại sao chưa đủ? | ___ |
-| **Solution** | 20 giây | AI giải thế nào? Automation hay augmentation? Tại sao chọn vậy? | ___ |
-| **Live demo** | 60 giây | Show 1 flow chính chạy thật. Chỉ ra: input → AI xử lý → output → user thấy gì | ___ |
-| **Lessons** | 20 giây | Failure mode chính là gì? Điều học được khi build? | ___ |
+| **Problem + Before** | 45 giây | Ai gặp vấn đề gì? Flow hiện tại ra sao? Tại sao chưa đủ? | ___ |
+| **Solution + After** | 45 giây | AI giải thế nào? Auto hay aug? Flow mới khác gì flow cũ? | ___ |
+| **Live demo** | 120 giây | Show flow chính chạy thật. Input → AI xử lý → output → user thấy gì. Nếu kịp: show 1 edge case + cách handle | ___ |
+| **Impact + Lessons** | 45 giây | Metric trước vs sau. Failure mode chính. Điều học được khi build. | ___ |
+
+## Q&A (5 phút)
+
+- Peer và GV hỏi — mỗi người trong nhóm phải trả lời được phần mình
+- Câu hỏi thường gặp: "Auto hay aug?", "Failure mode chính?", "AI sai thì sao?", "Phần mình làm gì?"
 
 ---
 
 ## Tips
 
 - **Show, don't tell:** demo chạy thật, không chỉ nói miệng
-- **Nói chậm:** 2 phút ngắn hơn bạn nghĩ — nói nhanh = peer không hiểu
+- **Nói chậm:** 5 phút ngắn hơn bạn nghĩ — nói nhanh = peer không hiểu
 - **Mỗi người nói:** phân công rõ trước, không để 1 người nói hết
 - **Chuẩn bị backup:** nếu demo crash → có screenshot/video backup
 - **Mở sẵn mọi thứ:** trước khi peer đến, laptop mở sẵn demo, không để mất thời gian load
@@ -29,7 +34,7 @@ Cấu trúc demo cho demo round. Tổng 2 phút, mỗi người trong nhóm nói
 
 - Đừng show code — peer cần thấy product, không cần thấy code
 - Đừng giải thích API — "dùng GPT-4o" là đủ
-- Đừng quá 2 phút — hard limit, peer cần thời gian điền feedback
+- Đừng quá 5 phút — hard limit, còn 5 phút Q&A
 - Đừng demo nhiều flow — 1 flow chính, demo tốt > demo nhiều
 
 ## Checklist trước demo
@@ -74,5 +79,5 @@ Mời 1 peer ngồi thử demo ngay tại chỗ (thay vì chỉ nhìn nhóm demo
 ### Câu hỏi mở rộng
 
 - Nếu demo crash giữa chừng, câu nói nào sẽ cứu tình huống? (Plan B nên chuẩn bị sẵn lời nói)
-- Demo 2 phút chỉ show được 1 flow — nếu có 5 phút, sẽ show thêm gì?
+- Có 5 phút trình bày — nên show 1 flow sâu hay 2-3 flow ngắn?
 - Peer hỏi "tại sao không dùng ChatGPT/Gemini trực tiếp?" — trả lời thế nào?

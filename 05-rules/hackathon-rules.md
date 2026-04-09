@@ -54,7 +54,7 @@ Chưa pass → GV giúp simplify scope. Code không kịp → chuyển option B 
 Checklist trước demo round:
 
 - [ ] POC chạy được hoặc mock flow ready
-- [ ] Demo script 2 phút: ai nói gì, show gì, thứ tự nào
+- [ ] Demo script 5 phút: ai nói gì, show gì, thứ tự nào
 - [ ] Poster/slides tóm tắt: Problem → Solution → Auto/Aug → Demo
 - [ ] Mỗi người trả lời được: "Auto hay aug?", "Failure mode chính?", "Phần mình làm gì?"
 - [ ] Feedback forms nhận đủ
@@ -98,15 +98,15 @@ Dùng AI tools (Cursor, Copilot, v0) để code: **OK.** Nhưng phải hiểu ou
 
 ---
 
-## Demo round rules (M4)
+## Demo round rules (M5)
 
-**Format:** peer demo + structured feedback trong zone (~5 team/zone).
+**Format:** lần lượt trình bày trong zone (~5 team/zone), 10 phút/nhóm.
 
 **Cách chơi:**
 
-1. Mỗi nhóm cử 2-3 người **ở lại demo** tại bàn, 2-3 người **đi xem** các team khác
-2. Đi xem + feedback **đủ** các team trong zone
-3. Mỗi lần xem: nghe demo (~3-4 phút) + điền feedback form (~1-2 phút)
+1. Các nhóm trong zone **lần lượt trình bày**, các nhóm còn lại ngồi nghe + feedback
+2. Mỗi nhóm: **5 phút trình bày** + **5 phút Q&A và feedback** từ peer + GV
+3. Sau mỗi nhóm trình bày, các nhóm khác **điền feedback form**
 
 **Deliverable:** mỗi nhóm nộp đủ feedback forms cho tất cả team đã xem. Không nộp đủ → trừ điểm.
 

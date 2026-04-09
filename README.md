@@ -9,9 +9,9 @@
 ```text
 SÁNG (9:00-13:00)              CHIỀU (14:00-16:00)            DEMO DAY (16:00-18:00)
 ┌────────────────────┐        ┌────────────────────┐         ┌────────────────────┐
-│   BUILD PROTOTYPE   │        │   POLISH + PREP     │         │  GALLERY WALK +     │
-│                     │        │                     │         │  DEMO ROUND         │
-│  M1: Canvas check   │        │  Polish prototype    │         │  60 phút             │
+│   BUILD PROTOTYPE   │        │   POLISH + PREP     │         │  DEMO ROUND          │
+│                     │        │                     │         │  (lần lượt/zone)    │
+│  M1: Canvas check   │        │  Polish prototype    │         │  10 phút/nhóm        │
 │  Build              │   →    │  Viết demo script    │    →    ├────────────────────┤
 │  M2: Show 1 thứ     │        │  M4: Dry run + setup │         │  TOP TEAMS PRESENT  │
 │  Build tiếp         │        │                     │         │  + TRAO GIẢI         │
@@ -33,7 +33,7 @@ SÁNG (9:00-13:00)              CHIỀU (14:00-16:00)            DEMO DAY (16:00
 | 13:00–14:00 | | Nghỉ trưa | |
 | 14:00 | | Polish + chuẩn bị demo | 15:00: "1h nữa Demo. Freeze code, focus narrative." |
 | 15:30 | **M4** | Demo prep done + dry run | Mỗi nhóm 1 bàn: laptop + poster/slides |
-| **16:00** | **M5** | **Gallery walk + demo round (60 phút)** | 2-3 ở lại trình bày + 2-3 đi xem + feedback form |
+| **16:00** | **M5** | **Demo round (10 phút/nhóm)** | Lần lượt trình bày trong zone, các nhóm khác nghe + feedback |
 | **17:00** | **M6** | **Top teams present + trao giải + closing** | |
 
 ---
@@ -84,13 +84,13 @@ Dùng template: [`02-templates/01-spec-template.md`](02-templates/01-spec-templa
 
 ---
 
-## Demo round (M5, 60 phút)
+## Demo round (M5, 10 phút/nhóm)
 
 **Cách chơi:**
 
-1. Mỗi nhóm cử 2-3 người **ở lại demo** tại bàn, 2-3 người **đi xem** nhóm khác
-2. Đi xem + feedback **đủ** các team trong zone
-3. Mỗi lần xem: nghe demo (~3-4 phút) + điền feedback form (~1-2 phút)
+1. Các nhóm trong cùng zone **lần lượt trình bày**, các nhóm còn lại ngồi nghe + feedback
+2. Mỗi nhóm: **5 phút trình bày** + **5 phút Q&A và feedback** từ peer + GV
+3. Sau mỗi nhóm trình bày, các nhóm khác **điền feedback form**
 
 **3 tiêu chí feedback (chấm 1-5):**
 
@@ -109,7 +109,7 @@ Thêm: 1 điều làm tốt + 1 gợi ý cải thiện.
 ## Checklist trước demo (M4, 15:30)
 
 - [ ] Prototype ready (ít nhất mock)
-- [ ] Demo script 2 phút: ai nói gì, show gì, thứ tự nào
+- [ ] Demo script 5 phút: ai nói gì, show gì, thứ tự nào
 - [ ] Poster/slides tóm tắt: Problem → Solution → Auto/Aug → Demo
 - [ ] Mỗi người trả lời được: "Auto hay aug?", "Failure mode chính?", "Phần mình làm gì?"
 - [ ] Feedback forms nhận đủ
@@ -367,7 +367,7 @@ Nếu test sớm từ tối D5 thì có thể iterate thêm 2-3 vòng, prompt s�
 | [`05-failure-modes.md`](02-templates/05-failure-modes.md) | Top 3 failure modes |
 | [`06-roi-3-scenarios.md`](02-templates/06-roi-3-scenarios.md) | ROI 3 kịch bản |
 | [`07-poster-layout.md`](02-templates/07-poster-layout.md) | Poster/slides layout |
-| [`08-demo-script.md`](02-templates/08-demo-script.md) | Demo script 2 phút |
+| [`08-demo-script.md`](02-templates/08-demo-script.md) | Demo script 5 phút + 5 phút Q&A |
 
 ### Hướng dẫn công cụ — [`03-tools-guide/`](03-tools-guide/)
 
